@@ -1,4 +1,4 @@
-import { BasePage } from "./basePage.js";
+import { BasePage } from '../pages/BasePage.js';
 import {test,expect} from "@playwright/test";
 export class LoginPage extends BasePage {
   constructor(page) {

@@ -44,7 +44,7 @@ test.describe('OrangeHRM',()=>{
         await dashboardPage.navigateToPIM() ;
         await pimPage.addEmployee('John','Tester')
     } )
-    test.only('Verify Employee Search',async ({page})=>{
+    test('Verify Employee Search',async ({page})=>{
         await loginPage.login('Admin','admin123');
         await dashboardPage.navigateToPIM() ;
         await pimPage.addEmployee('John','Tester')
